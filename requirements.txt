@@ -1,2 +1,4 @@
 requests>=2.31.0
 tqdm>=4.66.0
+customtkinter>=6.0.0
+darkdetect>=0.8.0

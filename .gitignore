@@ -1,0 +1,30 @@
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+*.log
+
+# PyInstaller / Build outputs
+build/
+dist/
+
+# PyDM local states and temp download chunks
+.pydm_temp/
+part_*.tmp
+pydm_state.json
+*.bin
+*.tmp
+*.zip
+*.exe
+
+# IDE configs
+.idea/
+.vscode/
+.project
+.pydevproject
+.settings/
