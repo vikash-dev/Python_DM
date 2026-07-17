@@ -1,6 +1,6 @@
 # PyDM - Python Download Manager
 
-PyDM is a high-performance, multi-threaded download manager written in Python. It mimics IDM's (Internet Download Manager) dynamic segmented delivery by splitting file downloads into multiple parallel connections using HTTP Range Requests, and provides a gorgeous dark-themed desktop dashboard using CustomTkinter as well as a robust CLI interface using `tqdm`.
+PyDM is a high-performance, multi-threaded download manager written in Python. It's dynamic segmented delivery by splitting file downloads into multiple parallel connections using HTTP Range Requests, and provides a gorgeous dark-themed desktop dashboard using CustomTkinter as well as a robust CLI interface using `tqdm`.
 
 ---
 
